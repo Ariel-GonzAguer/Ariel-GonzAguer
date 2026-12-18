@@ -1,24 +1,24 @@
 <div align="center">
 
-![Ariel GonzAgüer](https://capsule-render.vercel.app/api?type=soft&height=120&color=F43F5E&text=Ariel%20GonzAg%C3%BCer&fontSize=40&fontColor=eaeaea&desc=Front-End%20Dev%20·%20JAMStack&descSize=16&descAlignY=72)
+![Ariel GonzAgüer](https://capsule-render.vercel.app/api?type=soft&height=120&color=F43F5E&text=Ariel%20GonzAg%C3%BCer&fontSize=40&fontColor=eaeaea&desc=Front-End%20Dev%20·%20JAMStack%20·%20IA-orchestrator&descSize=16&descAlignY=72)
 
 [![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/-Tailwind-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?logo=firebase&logoColor=black)](https://firebase.google.com/)
-[![Waku](https://img.shields.io/badge/-Waku-000000?labelColor=000000&textColor=eaeaea)](https://waku.gg/)
-
+[![Waku](https://img.shields.io/badge/-Waku-000000?labelColor=000000&textColor=eaeaea&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAcbSURBVFhH5Zd9bBPnHcdPq9ggo0uAxC9n%2B%2B7s2Pdm%2B87n8%2Bs5fjm/BPNS1DGlQBkNDS9TRwUKE6gqpHSrJlVrVW0r0pi6vpE2kNAGSqBlZYXymjgJCU2zEMpLGWjTpk17kSr2R7V9J5sxZafNctH%2B20f66ix/fnfPV/c8/sME8X9PUoutX7a4%2BOKyJUvaHnxwsdDZ2TnHOPO/ZGNbW/03ijnlgWKxPZ1Ovkx4PJ5nM6kkcpk09FTy79lM8lY2kzqZy6R%2BktPTnblcbmmhUPAVCl83te3a9WXjA/8T7e3ts/P5PJnNZoN5XV%2Bup5NP6JmWV/VUy6CeSvwuk0wgnUwgqARAmM3mp0Weg1fkIfpEyLIPoaCMWFiBFlWRiIagRYLQosG/JGLq9ZZYaLQlFnq/JR7qT8TCPYlYuDsRU/clYqFDiaj6gRZVL8Yjyq/iYeWzeDgILaIiHlURDStQFAk%2BvwhO4MBzHjS7GBDmxsYljIOEl3Eg4nbCz7og8M3ghGZ4vOW4wfo94CQWgszCF%2BAhKQLkoABZFRFQvZXIqhf%2BoABvgAMvsWD97sr9btEFj%2BACy7sgsk7IbgZhFw03bYfNarpdeWV199ftccytu7HHzKHH5sdLdj92UxKeY/z4nsuPJ91%2BbPX48G3Wi/WciHZewGqexyqewyqex8OCgDW8gLWciA2sgE0eL77j9mKny4tnnD48T/uw2%2BHDS3Yfekk/tpuYz%2BfUzb5cV/eVtTO3bnY/FXzlN94irvAFXOXyuMzquOrJ4FNWx00uhxtcFp9yWVzndVzldEyzaVxi05XrVS6Da2wG19kMbrDZSq55dHziyWC6fGWzmObzmOJ0vGDiNxIEcd/MxSu8yEvsfk/k971s%2BG8DYgIlpbWSs8E8TkopnFV0nFeylQwFcxiLLMZYaBEuhIooKTkMK3mUlDwGlRzOlOdCC1FSFuK80opDgoY%2BT/jzl11KaaOqzjKuPZOmEEFwPyKFx6b8i3BNXYb31NzI2jn1y7d8zbpqa4N1dWeD5ZtdVtfmEaV4%2B1pwKU6K6cub55Pt2xbY1mxbYF%2B9dZ511br6%2BcsHpPTEJ4GlmJCK%2BAHJPiYShJsgiNp%2B5of5ZHDcm8eV4FL8Il7sNfoyI1Lrn276F2GI148ZXZkBKXVkSipi1JfDAZ8WMvqZfGmvmd90yC49ddAe6DrsUHcMONS9J5gYzjW34H13fPoEHd5xhop23Ul45xln7NnzzYm/jjlbcJqO3ah8R4W7TlHRrpNUuOs4pe4ccEaunWLiOM5EcdAR7O53yDt6SV9XP%2Bl76qcWrm1mgVnvWOU/TtIaLtIJTNItmKQTGHFEccERxRSl4VZz%2Bk7cGdxyp3HTk8akU8OEU8MlVwK3mlOV3HTdyQ1nChOOOIbsEZyzRTBGaRinNQxTMUzQcfRa/Sf%2BtbpKELOO8onffiy34oKUxwU5j1E5h5FAASPlz0oeY0oeF4MFfKT%2BM6HWO1ELuFiOksd4oJwcxuUcLgTK9%2BdR8mVRknKV5wwHCijJeUworejjI0dnvgFis9VR2G61bdhG2js6LbZHnqP5H4/48viluhT9cnLsCZJpf5p0PbqLdHYYs3NGniSdHTvM9KPbSab9DSk%2BOSq1YtCXxQ8Z7%2B7HLbZHtpjJjq0m%2B/rHbTb53woYeZcK58ZdSVyRijiuZPuMvhbe8msD42wGJSaBt%2B1K0eircsAiLS9RMUz5Cjim6P1GXwu93ti7Q4yGU2QI3WbhIaOvyn6bv22EjuOSvxXvBfS3jL4W%2BsT40ZIzgdO2MF43CyuMvioHSPmhUUbDdLmArB8w%2BlroFWNH7hbYa%2BZXGn1VeklpxagzgcvSQhwL3NsZ6BVjA0N3C1jF1UZflZkFfh7Q9xt9LewXogNDTg1nyltg4duNvip9pLSyXGBaWljegnssEHtn0KndPQMdRl%2BVfVb/w8OMhqnKGcjsM/pa2CfGDpYLnLKH8IbVu87oq7LPJq0pMRo%2B9uVx9B4L9Iixt887NXxoD%2BF1q7jB6KvSQ/rbB6k4PvLmcFhO9Rh9LfSI0b5zzjg%2BtKvotojfMvqq9JBSxzlHFGOijkPKvRV4U4z2nnXFcdIexKtmfpPRV6W8Z6cdYYwKGRwKZt40%2Blro5iP7T7ti%2BMAexCsmYYvRV%2BWYVV49Yo9gUtBxPJj7mdHXwkEh/tqwU8N5exhHLL4vtAX3rSTte75PcXje7ceWZs%2BgXF/fYByqBl1f37COZoafoTl818FihZXsJgiipj82ZeoYR%2BMfHE4TaJcZnMsCp6nBbxyqBtPUILsYE%2Bx0I2zUAjjI%2Bbfnzp3baJz7b3zVaWv6NcuYwTEWsIwFlGW%2BaByqht08z%2BemTPBQJjQ7mkBZF/y55gILCOJ%2B2jr/M5Y2oVyCpc2wfMEC5nIBRxM8VBOa7Y2gLPPQVFdnMc79A22TKWJb9hP0AAAAAElFTkSuQmCC)](https://waku.gg/)
+[![PocketBase](https://img.shields.io/badge/-PocketBase-000000?labelColor=000000&textColor=eaeaea&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSIjQjhEQkU0IiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHBhdGggZD0iTTUuNjg0IDEyYS42MzIuNjMyIDAgMCAxLS42MzEtLjYzMlY0LjQyMWMwLS4zNDkuMjgyLS42MzIuNjMxLS42MzJoMi4zN2MuNDYgMCAuODg5LjA0NyAxLjI4Ny4xMzkuNDA3LjA4NC43NTguMjMgMS4wNTMuNDQuMzAzLjIwMi41NDEuNDc1LjcxNS44Mi4xNzMuMzM1LjI2Ljc1LjI2IDEuMjQ2IDAgLjQ3OS0uMDkyLjg5NC0uMjczIDEuMjQ3YTIuMzczIDIuMzczIDAgMCAxLS43MTUuODY5IDMuMTEgMy4xMSAwIDAgMS0xLjA1My41MDNjLS4zOTguMTEtLjgyMy4xNjQtMS4yNzMuMTY0aC0uNDZhLjYzMi42MzIgMCAwIDAtLjYzMi42MzJ2MS41MmEuNjMyLjYzMiAwIDAgMS0uNjMyLjYzMVptMS4yNzktNC44ODhjMCAuMzQ5LjI4My42MzIuNjMyLjYzMmguMzQzYzEuMDQgMCAxLjU2LS40MzcgMS41Ni0xLjMxIDAtLjQyOC0uMTM1LS43My0uNDA0LS45MDctLjI2LS4xNzYtLjY0NS0uMjY0LTEuMTU2LS4yNjRoLS4zNDNhLjYzMi42MzIgMCAwIDAtLjYzMi42MzFabTYuMyAxMy4wOThhLjYzMi42MzIgMCAwIDEtLjYzMS0uNjMxdi02Ljk0N2EuNjMuNjMgMCAwIDEgLjYzMS0uNjMyaDIuMjAzYy40NCAwIC44NDUuMDM0IDEuMjE2LjEuMzguMDYuNzA4LjE2OS45ODQuMzI4LjI3Ni4xNi40OTIuMzcuNjQ3LjYzLjE2NC4yNi4yNDYuNTg3LjI0Ni45ODIgMCAuMTg1LS4wMy4zNy0uMDkuNTU0YTEuNTM3IDEuNTM3IDAgMCAxLS4yNi41MTYgMS44NTcgMS44NTcgMCAwIDEtMS4wNzYuNy4wMzEuMDMxIDAgMCAwLS4wMjMuMDNjMCAuMDE1LjAxLjAyOC4wMjUuMDMuNTkxLjExMSAxLjA0LjMyIDEuMzQ2LjYyNi4zMTEuMzEuNDY2Ljc0My40NjYgMS4yOTcgMCAuNDItLjA4Mi43OC0uMjQ2IDEuMDgzYTIuMTUzIDIuMTUzIDAgMCAxLS42ODUuNzU1IDMuNCAzLjQgMCAwIDEtMS4wMzYuNDQxIDUuNDc3IDUuNDc3IDAgMCAxLTEuMjY4LjEzOXptMS4yNzEtNS41NDJjMCAuMzQ5LjI4My42MzEuNjMyLjYzMWguMjFjLjQ2NSAwIC44MDItLjA4OCAxLjAwOS0uMjY0LjIwNy0uMTc2LjMxLS40MjQuMzEtLjc0MyAwLS4zMDItLjEwNy0uNTE2LS4zMjMtLjY0Mi0uMjA3LS4xMzUtLjUzNS0uMjAyLS45ODQtLjIwMmgtLjIyMmEuNjMyLjYzMiAwIDAgMC0uNjMyLjYzMlptMCAzLjQ2M2MwIC4zNDkuMjgzLjYzMS42MzIuNjMxaC4zOWMxLjAxOSAwIDEuNTI4LS4zNjkgMS41MjgtMS4xMDggMC0uMzYtLjEyNS0uNjIxLS4zNzYtLjc4LS4yNDEtLjE2LS42MjUtLjI0LTEuMTUyLS4yNGgtLjM5YS42MzIuNjMyIDAgMCAwLS42MzIuNjMyek0xLjM4OSAwQy42MjkgMCAwIC42MjkgMCAxLjM4OVYxNS4wM2ExLjQgMS40IDAgMCAwIDEuMzg5IDEuMzlIOC4yMWEuNjMyLjYzMiAwIDAgMCAuNjMtLjYzMi42MzIuNjMyIDAgMCAwLS42My0uNjNIMS4zODljLS4wNzggMC0uMTI1LS4wNS0uMTI1LS4xMjhWMS4zOWMwLS4wNzguMDQ3LS4xMjUuMTI1LS4xMjVIMTUuMDNjLjA3OCAwIC4xMjcuMDQ3LjEyNy4xMjV2Ni44MmEuNjMyLjYzMiAwIDAgMCAuNjMxLjYzLjYzMi42MzIgMCAwIDAgLjYzMy0uNjNWMS4zODlBMS40IDEuNCAwIDAgMCAxNS4wMzIgMFpNMTUuNzkgNy41NzhhLjYzMi42MzIgMCAwIDAtLjYzMi42MzMuNjMyLjYzMiAwIDAgMCAuNjMxLjYzaDYuODIyYy4wNzggMCAuMTI1LjA1LjEyNS4xMjhWMjIuNjFjMCAuMDc4LS4wNDcuMTI1LS4xMjUuMTI1SDguOTdjLS4wNzcgMC0uMTI3LS4wNDctLjEyNy0uMTI1di02LjgyYS42MzIuNjMyIDAgMCAwLS42MzEtLjYzLjYzMi42MzIgMCAwIDAtLjYzMy42M3Y2LjgyMkExLjQgMS40IDAgMCAwIDguOTY4IDI0aDEzLjY0M2MuNzYgMCAxLjM4OS0uNjI5IDEuMzg5LTEuMzg5VjguOTdhMS40IDEuNCAwIDAgMC0xLjM4OS0xLjM5WiIvPjwvc3ZnPg==)](https://pocketbase.io/)
+[![VPS](https://img.shields.io/badge/-Self--hosted%20VPS-F43F5E)]()
+[![opencode](https://img.shields.io/badge/-opencode-3DA639?logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSIjMDAwMDAwIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHBhdGggZD0iTTIyIDI0SDJWMGgyMHpNMTcgNC44SDd2MTQuNGgxMHoiLz48L3N2Zz4=)](https://opencode.ai/)
 
 </div>
 
 ```ts
 const Ariel: Record<string, string | number | string[]> = {
   ubicación: 'Costa Rica',
-  edad: 32,
   ocupación: 'Brewer',
   certificadoEn: ['FrontEnd Engineer', 'UX Design'],
-  lenguajeFavorito: 'TypeScript',
-  frameworkFavorito: 'Waku',
+  lenguajes: ['TypeScript'],
+  stacks: ['JAMStack', 'Waku', 'Firebase', 'PocketBase en VPS'],
   modelosFavoritos: ['Mimo v2.5 Pro', 'Deepseek V4 Pro', 'Kimi k2.7'],
 }
 ```
@@ -26,6 +26,7 @@ const Ariel: Record<string, string | number | string[]> = {
 ## Sobre mí
 
 Desarrollador Front-End enfocado en accesibilidad, sostenibilidad y minimalismo.
+Ahora también administro mi propio VPS con PocketBase y desarrollo con agentes de IA.
 Fundador de [Gato Rojo Lab](https://gatorojolab.com/).
 
 ## Estadísticas
@@ -34,7 +35,6 @@ Fundador de [Gato Rojo Lab](https://gatorojolab.com/).
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ariel-GonzAguer&theme=transparent" alt="Lenguajes por repositorio" height="160" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ariel-GonzAguer&theme=transparent" alt="Lenguajes por commits" height="160" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ariel-GonzAguer&theme=transparent" alt="Estadísticas" height="160" />
-
 </div>
 
 ## Contacto
